@@ -1,0 +1,5 @@
+studio9
+*.o
+*.bak
+*~
+*.dSYM/
