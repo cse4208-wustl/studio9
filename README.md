@@ -38,7 +38,9 @@ Record your answers in `ANSWERS.md` as you work. Include the names of everyone w
    - declares a pointer to a `const std::string` member of the derived class that points to the string member declared in the derived class
    - declares a pointer to a `const std::string` member of the derived class that points to the string member declared in the base class
    - declares a pointer to a `const std::string` member of the base class that points to the string member declared in the base class
-   - prints the string obtained by fetching the members pointed to by the first two pointers from the derived-class object and by fetching the member pointed to by the third pointer from the base-class object
+   - uses the first pointer with the derived-class object and prints the resulting string
+   - uses the second pointer with the derived-class object and prints the resulting string
+   - uses the third pointer with the base-class object and prints the resulting string
 
    Build and run your program. In your answers, show:
 
