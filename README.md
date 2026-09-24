@@ -30,7 +30,7 @@ Record your answers in `ANSWERS.md` as you work. Include the names of everyone w
 
    Remove any contents from the program's `main` function except the statement at the end that returns a descriptively named symbol whose value is `0` to indicate success.
 
-   Add a public member variable of type `std::string` to both the base and derived classes from the previous studio, and modify the default constructor of each class so that it initializes its member variable with the name of the class.
+   Add a public member variable of type `std::string` to both the base and derived classes from studio6, and modify the default constructor of each class so that it initializes its member variable with the name of the class.
 
    Modify `main` so that it:
 
